@@ -1,0 +1,205 @@
+.logo {
+  margin: 50px auto;
+} 
+
+.main-visual,footer {
+  max-width: 1440px;
+  margin: 0 auto;
+}
+
+.pc { display: block !important; }
+.sp { display: none !important; }
+
+.logo,footer {
+  text-align: center;
+}
+
+body {
+  font-family: "Arial", "Hiragino Kaku Gothic ProN", sans-serif;
+  font-size: 16px;
+}
+
+.nav-menu {
+  font-size: 18px;
+  display: flex;
+  justify-content: center;
+  gap: 80px;
+  margin: 40px auto 139px;
+  letter-spacing: 0.1em;
+}
+
+.nav-menu li a:hover {
+  text-decoration: underline;
+}
+
+.concept {
+  max-width: 1170px;
+  margin: 0 auto;
+  padding: 0 30px;
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.concept-image {
+  flex: 1;
+}
+.concept-content {
+  flex: 1;
+  letter-spacing: 0.1em;
+}
+
+.concept-title {
+  width: 70px; height: 19px;
+}
+
+.concept-subtitle {
+  color: #24A8BF;
+  width: 313px; height: 43px;
+  font-size: 32px;
+  font-weight: 600;
+  margin: 20px 0 30px ;
+}
+
+.message {
+  font-weight: 300;
+  line-height: 1.8;
+}
+
+.blog-title {
+  text-align: center;
+  font-size: 32PX;
+  letter-spacing: 0.08em;
+  width: 76px; height: 32px;
+  color: #24A8BF;
+  margin: 51px auto 18px;
+}
+
+.blog-subtitle {
+  text-align: center;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  margin: 0 auto 30px;
+}
+
+.blog-content {
+  max-width: 1110px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  padding: 0 30px;
+  gap: 30px;
+}
+
+.blog-content li {
+  width:calc((100% - 60px) / 3);
+}
+
+.content-img {
+  margin-bottom: 12px;
+}
+
+.content-title {
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.6;
+}
+
+.date {
+  font-size: 12px;
+  letter-spacing: 0.03em;
+  margin-top: 6px;
+}
+
+section a:hover {
+ opacity: 0.5;
+}
+
+.button {
+  color: #24A8BF;
+  box-sizing: border-box;
+  border: 1px solid #24A8BF;
+  font-size: 15px;
+  border-radius: 3px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  width: 220px; height: 51px;
+  margin: 30px auto 50px auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+.button .triangle {
+  width: 9px; height: 5px;
+  border-top: 2px solid transparent;  /* 上下を透明に */
+  border-bottom: 2px solid transparent;
+  border-left: 5px solid #24A8BF; /* 欲しい三角形の色のボーダー */
+  position: absolute;           /* 図形を絶対配置 */
+  right: 20.5px;
+}
+
+.button:hover {
+  background: #24A8BF;
+  color: white;
+  transform: translateY(-2px);
+}
+
+.button:hover .triangle {
+  border-left: 5px solid white;
+}
+
+.button:active {
+  transform: translateY(0);
+}
+
+footer {
+  background-color: #000;
+  padding: auto 630px;
+  color: #8B8B8B;
+  font-size: 12px;
+}
+
+footer img {
+  display: inline-block;
+  margin: 70px auto 50px;
+}
+
+footer p{
+  display: inline-block;
+  width: 74px; height: 14px;
+  margin-bottom: 30px;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+@media(max-width:750px){
+  .pc { display: none !important; }
+  .sp { display: block !important; }
+
+  .concept {
+    flex-direction: column;
+  }
+
+  .blog-content{
+    flex-direction: column;
+    align-items: center;
+    padding: 0 20px;
+   }
+  
+  .blog-content li {
+    width: 100%;
+  }
+
+  .button {
+    margin-top: 20px;
+    width: calc(100% - 40px)
+  }
+}
